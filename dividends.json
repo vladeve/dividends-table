@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "updated": "2026-12-26",
+  "dividends": [
+    {
+      "ticker": "X5",
+      "lastDay": "2026-12-10",
+      "registryDate": "2026-12-11",
+      "amount": "204",
+      "currency": "RUB",
+      "period": "9 месяцев 2026 года",
+      "source": "https://www.x5.ru/ru/investors/dividends/"
+    },
+    {
+      "ticker": "LKOH",
+      "lastDay": "2026-12-08",
+      "registryDate": "2026-12-09",
+      "amount": "535",
+      "currency": "RUB",
+      "period": "9 месяцев 2026 года",
+      "source": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/Dividends"
+    },
+    {
+      "ticker": "GMKN",
+      "lastDay": "2026-10-09",
+      "registryDate": "2026-10-12",
+      "amount": "1.85",
+      "currency": "RUB",
+      "period": "1 полугодие 2026 года",
+      "source": "https://nornickel.ru/investors/shareholders/dividends/"
+    },
+    {
+      "ticker": "NVTK",
+      "lastDay": "2026-10-09",
+      "registryDate": "2026-10-12",
+      "amount": "35.50",
+      "currency": "RUB",
+      "period": "1 полугодие 2026 года",
+      "source": "https://www.novatek.ru/ru/investors/dividends/"
+    },
+    {
+      "ticker": "YDEX",
+      "lastDay": "2026-09-18",
+      "registryDate": "2026-09-21",
+      "amount": "110",
+      "currency": "RUB",
+      "period": "1 полугодие 2026 года",
+      "source": "https://ir.yandex.ru/shareholder-meetings"
+    },
+    {
+      "ticker": "SBER",
+      "lastDay": "2026-07-17",
+      "registryDate": "2026-07-20",
+      "amount": "37.64",
+      "currency": "RUB",
+      "period": "2025 год",
+      "source": "https://bbr.ru/data/files/43b20c3f64417e53"
+    },
+    {
+      "ticker": "SBERP",
+      "lastDay": "2026-07-17",
+      "registryDate": "2026-07-20",
+      "amount": "37.64",
+      "currency": "RUB",
+      "period": "2025 год",
+      "source": "https://bbr.ru/data/files/43b20c3f64417e53"
+    },
+    {
+      "ticker": "X5",
+      "lastDay": "2026-07-06",
+      "registryDate": "2026-07-07",
+      "amount": "245",
+      "currency": "RUB",
+      "period": "2025 год",
+      "source": "https://www.x5.ru/ru/investors/dividends/"
+    },
+    {
+      "ticker": "LKOH",
+      "lastDay": "2026-04-30",
+      "registryDate": "2026-05-04",
+      "amount": "278",
+      "currency": "RUB",
+      "period": "2025 год",
+      "source": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/Dividends"
+    },
+    {
+      "ticker": "YDEX",
+      "lastDay": "2026-04-24",
+      "registryDate": "2026-04-27",
+      "amount": "110",
+      "currency": "RUB",
+      "period": "2025 год",
+      "source": "https://ir.yandex.ru/shareholder-meetings"
+    },
+    {
+      "ticker": "LKOH",
+      "lastDay": "2026-01-09",
+      "registryDate": "2026-01-12",
+      "amount": "397",
+      "currency": "RUB",
+      "period": "9 месяцев 2025 года",
+      "source": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/Dividends"
+    },
+    {
+      "ticker": "X5",
+      "lastDay": "2026-01-05",
+      "registryDate": "2026-01-06",
+      "amount": "368",
+      "currency": "RUB",
+      "period": "9 месяцев 2025 года",
+      "source": "https://www.x5.ru/ru/investors/dividends/"
+    },
+    {
+      "ticker": "YDEX",
+      "lastDay": "2025-09-26",
+      "registryDate": "2025-09-29",
+      "amount": "80",
+      "currency": "RUB",
+      "period": "1 полугодие 2025 года",
+      "source": "https://ir.yandex.ru/shareholder-meetings"
+    },
+    {
+      "ticker": "X5",
+      "lastDay": "2025-07-08",
+      "registryDate": "2025-07-09",
+      "amount": "648",
+      "currency": "RUB",
+      "period": "2024 год",
+      "source": "https://www.x5.ru/ru/investors/dividends/"
+    },
+    {
+      "ticker": "LKOH",
+      "lastDay": "2025-06-02",
+      "registryDate": "2025-06-03",
+      "amount": "541",
+      "currency": "RUB",
+      "period": "2024 год",
+      "source": "https://lukoil.ru/InvestorAndShareholderCenter/Securities/Dividends"
+    },
+    {
+      "ticker": "YDEX",
+      "lastDay": "2025-04-25",
+      "registryDate": "2025-04-28",
+      "amount": "80",
+      "currency": "RUB",
+      "period": "2024 год",
+      "source": "https://ir.yandex.ru/shareholder-meetings"
+    }
+  ]
+}

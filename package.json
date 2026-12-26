@@ -1,0 +1,6 @@
+{
+  "name": "dividends-table",
+  "private": true,
+  "type": "module",
+  "scripts": { "update": "node update.js", "test": "node --test" }
+}
